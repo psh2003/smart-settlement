@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Smart Settlement</string>
+    <string name="title_home">계산내역</string>
+    <string name="btn_scan">영수증 스캔</string>
+    <string name="title_scan_result">메뉴목록</string>
+    <string name="title_settlement">메뉴목록</string>
+    <string name="title_result">요약</string>
+    <string name="btn_next">다음</string>
+    <string name="btn_share">공유</string>
+</resources>
