@@ -12,4 +12,5 @@
     <color name="toss_blue">#0064FF</color>
     <color name="toss_background">#F2F4F6</color>
     <color name="toss_grey">#B0B8C1</color>
+    <color name="toss_input_background">#F9FAFB</color>
 </resources>
